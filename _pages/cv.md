@@ -37,7 +37,9 @@ Education
 Projects
 ======
 **2026 — 2030** Assessing the habitability of detected exoplanets with interior-atmosphere models of long-term planetary evolution. *DFG Collaborative Research Centre* [Habitability as a fundamental planetary process](https://www.geo.fu-berlin.de/en/geol/fachrichtungen/planet/projects/SFB1759/index.html). \
-**2024 — 2025** The co-evolution of mantle and core over Earth's history. *DFG Priority Program* [DeepDyn: Reconstructing the deep dynamics of planet Earth over geologic time](https://www.geo.lmu.de/deepdyn/de/index.html). \
+**2027 — 2030** The constrained evolution of the Earth’s mantle and core with a basal magma ocean
+*DFG Priority Program* [DeepDyn: Reconstructing the deep dynamics of planet Earth over geologic time (2nd phase)](https://www.geo.lmu.de/deepdyn/de/index.html). \
+**2024 — 2026** The co-evolution of mantle and core over Earth's history. *DFG Priority Program* [DeepDyn: Reconstructing the deep dynamics of planet Earth over geologic time (1st phase)](https://www.geo.lmu.de/deepdyn/de/index.html). \
 **2024 — 2025** The thermal and petrological history of Mercury’s heterogeneous mantle. [*ISSI International Team*](https://teams.issibern.ch/mercurysmantle/). \
 **2023 — 2025** PLAGeS: Physics-based Learning Algorithms for Geophysical fluid Simulations. *BMBF*. [Datenkompetenzen für den wissenschaftlichen Nachwuchs](https://www.bildung-forschung.digital/digitalezukunft/de/wissen/Datenkompetenzen/datenkompetenzen_wissenschaftlichen_nachwuchs/datenkompetenzen_wiss_nachwuchs_node.html). \
 **2022 — 2025** Structure and thermal evolution models for Neptune-like planets. *DFG Research Unit* [Matter under planetary interior conditions](https://www.for2440.uni-rostock.de/home/). \
